@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Are You on a Billion-Dollar Track? | easySuccess.com</title>
+    <style>
+        :root {
+            --orange: #f47c20;
+            --gray: #808080;
+            --light-gray: #f4f4f4;
+            --border-gray: #a9a9a9;
+            --black: #000000;
+            --bg: #efefef;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.5;
+            color: var(--black);
+            margin: 0;
+            padding: 0;
+            background: var(--bg);
+        }
+
+        .page-wrap {
+            max-width: 1080px;
+            margin: 0 auto;
+            padding: 24px 24px 40px;
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 5px solid var(--orange);
+            margin-bottom: 18px;
+            padding-bottom: 12px;
+        }
+
+        .header h1 {
+            color: var(--orange);
+            margin: 0;
+            font-size: 3.1em;
+            font-weight: 800;
+            line-height: 1.05;
+        }
+
+        .section-box {
+            border: 1px solid var(--border-gray);
+            background: transparent;
+            margin-bottom: 26px;
+        }
+
+        .section-title {
+            background: var(--orange);
+            color: white;
+            padding: 14px 14px;
+            font-size: 1.1em;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.2px;
+        }
+
+        .section-content {
+            padding: 26px;
+        }
+
+        .grid-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px 16px;
+        }
+
+        .income-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 12px;
+            margin-top: 8px;
+        }
+
+        label {
+            display: block;
+            font-weight: 700;
+            margin-bottom: 6px;
+            color: #111;
+            font-size: 0.98em;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        input[type="password"],
+        select {
+            width: 100%;
+            padding: 12px 12px;
+            border: 1px solid var(--border-gray);
+            border-radius: 0;
+            background: white;
+            font-size: 1em;
+        }
+
+        .question-block {
+            margin-bottom: 26px;
+            padding-bottom: 18px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .question-block:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .question-text {
+            display: block;
+            font-weight: 800;
+            font-size: 1.08em;
+            margin-bottom: 12px;
+        }
+
+        .option-label {
+            display: block;
+            padding: 10px 12px;
+            margin: 6px 0;
+            border: 1px solid #ddd;
+            background: #fff;
+            cursor: pointer;
+            font-weight: 400;
+        }
+
+        .option-label:hover {
+            background: #fff7ef;
+            border-color: var(--orange);
+        }
+
+        input[type="radio"] {
+            margin-right: 10px;
+            accent-color: var(--orange);
+            transform: scale(1.1);
+        }
+
+        .btn-row {
+            display: flex;
+            justify-content: flex-end;
+            margin-top: 22px;
+        }
+
+        .btn {
+            background: var(--orange);
+            color: #fff;
+            border: none;
+            padding: 16px 28px;
+            font-size: 1em;
+            font-weight: 800;
+            border-radius: 999px;
+            cursor: pointer;
+            min-width: 240px;
+        }
+
+        .btn:hover { opacity: 0.92; }
+
+        .hidden { display: none !important; }
+
+        .muted {
+            color: #666;
+            font-size: 0.95em;
+        }
+
+        .candidate-label {
+            text-align: center;
+            margin-top: 8px;
+            color: #666;
+            font-weight: 600;
+        }
+
+        .sub-choice-wrap {
+            margin-top: 10px;
+            margin-left: 22px;
+            padding: 14px;
+            border: 1px solid #ddd;
+            background: #fafafa;
+        }
+
+        .sub-choice-title {
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .sub-choice-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px 16px;
+        }
+
+        .sub-choice-grid label {
+            font-weight: 400;
+            margin-bottom: 0;
+        }
+
+        .password-screen {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--bg);
+            padding: 24px;
+        }
+
+        .password-card {
+            width: 100%;
+            max-width: 520px;
+            border: 1px solid var(--border-gray);
+            background: white;
+            padding: 30px;
+        }
+
+        .password-card h2 {
+            margin: 0 0 12px 0;
+            color: var(--orange);
+            font-size: 2em;
+            line-height: 1.1;
+        }
+
+        .password-error {
+            color: #b00020;
+            margin-top: 10px;
+            font-weight: 600;
+        }
+
+        .report-box {
+            background: white;
+            border: 1px solid #ddd;
+            padding: 18px;
+            margin-bottom: 18px;
+        }
+
+        @media (max-width: 800px) {
+            .grid-info,
+            .income-grid,
+            .sub-choice-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .header h1 {
+                font-size: 2.1em;
+            }
+
+            .btn-row {
+                justify-content: center;
+            }
+
+            .btn {
+                width: 100%;
+                min-width: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- PASSWORD GATE -->
+    <div id="passwordScreen" class="password-screen">
+        <div class="password-card">
+            <h2>Protected Assessment</h2>
+            <p class="muted">Please enter the password to access the Billion-Dollar Track Assessment.</p>
+            <label for="sitePassword">Password</label>
+            <input type="password" id="sitePassword" />
+            <div class="btn-row" style="justify-content:flex-start; margin-top:16px;">
+                <button class="btn" type="button" onclick="unlockSite()">Enter</button>
+            </div>
+            <div id="passwordError" class="password-error hidden">Incorrect password. Please try again.</div>
+        </div>
+    </div>
+
+    <!-- APP -->
+    <div id="appContainer" class="hidden">
+        <div class="page-wrap">
+
+            <!-- PAGE 1: PERSONAL DETAILS -->
+            <div id="introPage">
+                <div class="header">
+                    <h1>Are You on a Billion-Dollar Track?</h1>
+                </div>
+
+                <form id="introForm">
+                    <div class="section-box">
+                        <div class="section-title">Personal Details</div>
+                        <div class="section-content">
+                            <div class="grid-info">
+                                <div>
+                                    <label>Full Name</label>
+                                    <input type="text" id="fullName" required>
+                                </div>
+                                <div>
+                                    <label>Age</label>
+                                    <input type="number" id="age" required>
+                                </div>
+                                <div>
+                                    <label>City</label>
+                                    <input type="text" id="city" required>
+                                </div>
+                                <div>
+                                    <label>Post Code</label>
+                                    <input type="text" id="postCode" required>
+                                </div>
+                                <div>
+                                    <label>Current Occupation</label>
+                                    <input type="text" id="currOcc" required>
+                                </div>
+                                <div>
+                                    <label>Proposed Occupation</label>
+                                    <input type="text" id="propOcc" required>
+                                </div>
+                            </div>
+
+                            <div style="margin-top:16px;">
+                                <label>Last 3 Years Personal Income (£)</label>
+                                <div class="income-grid">
+                                    <input type="number" id="incYear1" placeholder="Year 1" required>
+                                    <input type="number" id="incYear2" placeholder="Year 2" required>
+                                    <input type="number" id="incYear3" placeholder="Year 3" required>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="btn-row">
+                        <button type="button" class="btn" onclick="goToAssessment()">Start with Assessment</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- PAGE 2: BILLIONAIRE ASSESSMENT -->
+            <div id="assessmentPage" class="hidden">
+                <div class="header">
+                    <h1>Billionaire Assessment</h1>
+                    <div id="assessmentCandidateLabel" class="candidate-label"></div>
+                </div>
+
+                <div class="section-box">
+                    <div class="section-title">Billionaire Assessment</div>
+                    <div class="section-content" id="assessmentQuestions"></div>
+                </div>
+
+                <div class="btn-row">
+                    <button type="button" class="btn" onclick="generateFinalReport()">Generate Final Success Report</button>
+                </div>
+            </div>
+
+            <!-- PAGE 3: REPORT -->
+            <div id="reportPage" class="hidden">
+                <div class="header">
+                    <h1>Success Trajectory Report</h1>
+                    <div id="reportCandidateLabel" class="candidate-label"></div>
+                </div>
+
+                <div id="reportContent"></div>
+
+                <div class="btn-row" style="gap:12px; flex-wrap:wrap;">
+                    <button type="button" class="btn" onclick="window.print()">Download as PDF Report</button>
+                    <button type="button" class="btn" onclick="restartAssessment()">Restart Assessment</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        const SITE_PASSWORD = "eS26";
+
+        let userData = {};
+        let currentMax = 0;
+        let currentEarned = 0;
+
+        const generalBusinessSubOptions = [
+            "Restaurants",
+            "Accounting",
+            "Professional Services",
+            "Consulting",
+            "Services",
+            "Marketing Agency",
+            "Real Estate Services",
+            "Legal Services",
+            "Retail",
+            "E-commerce",
+            "Logistics",
+            "Construction",
+            "Healthcare Services"
+        ];
+
+        const assessmentData = [
+            {
+                question: "1. Have you calculated what lifestyle (including investments) you want in 10 years? How much annual income pre-tax do you need to make in order to give you that lifestyle you want?",
+                type: "radio",
+                name: "q1",
+                options: [
+                    { text: "£50,000 – £200,000 pa", score: 2, max: 10 },
+                    { text: "£200,000 – £500,000 pa", score: 4, max: 10 },
+                    { text: "£500,000 – £1,000,000 pa", score: 6, max: 10 },
+                    { text: "£1,000,000 – £2,000,000 pa", score: 8, max: 10 },
+                    { text: "£2,000,000+ pa", score: 10, max: 10 }
+                ]
+            },
+            {
+                question: "2. Which of the following types of industries would make you feel most comfortable?",
+                type: "radio-with-suboptions",
+                name: "q2",
+                neutralMax: 10,
+                neutralScore: 5,
+                options: [
+                    { text: "Fintec, Software, AI", score: 5, max: 10 },
+                    { text: "Payments/Lending", score: 5, max: 10 },
+                    { text: "Energy/Scientific", score: 5, max: 10 },
+                    { text: "General Businesses", score: 5, max: 10, hasSuboptions: true }
+                ]
+            },
+            {
+                question: "3. What does your work life look like?",
+                type: "radio",
+                name: "q3",
+                options: [
+                    { text: "I’m a student", score: 0, max: 0 },
+                    { text: "I’m an employee", score: 0, max: 0 },
+                    { text: "I own a business", score: 0, max: 0 },
+                    { text: "Retired", score: 0, max: 0 }
+                ]
+            },
+            {
+                question: "4. If you are a student, which best describes your university and course?",
+                type: "radio",
+                name: "q4",
+                options: [
+                    { text: "Local or regional university", score: 2, max: 8 },
+                    { text: "Recognised national university", score: 4, max: 8 },
+                    { text: "Top national or international university (e.g., Russell Group, Ivy-equivalent, leading technical institutions)", score: 6, max: 8 },
+                    { text: "Globally elite institution and competitive course (e.g., Harvard, Stanford, MIT, Oxford, Cambridge, ETH, top-tier engineering/economics/business programs)", score: 8, max: 8 },
+                    { text: "Not Applicable", score: null, max: null, na: true }
+                ]
+            },
+            {
+                question: "5. If you are currently employed, how much do you currently earn per year?",
+                type: "radio",
+                name: "q5",
+                options: [
+                    { text: "Up to $42,000", score: 5, max: 10 },
+                    { text: "Between $43,000 and $60,000", score: 5, max: 10 },
+                    { text: "$61,000–$100,000", score: 5, max: 10 },
+                    { text: "$100,000+", score: 5, max: 10 },
+                    { text: "Not Applicable", score: null, max: null, na: true }
+                ]
+            },
+            {
+                question: "6. Do you own a business?",
+                type: "radio",
+                name: "q6",
+                options: [
+                    { text: "No", score: 2, max: 10 },
+                    { text: "I’m employed & have a side-hustle", score: 4, max: 10 },
+                    { text: "Built but never exited", score: 6, max: 10 },
+                    { text: "Yes currently", score: 8, max: 10 },
+                    { text: "Yes modest exit", score: 9, max: 10 },
+                    { text: "Yes currently and also had a significant previous exit", score: 10, max: 10 }
+                ]
+            },
+            {
+                question: "7. If you own or previously owned a business, what is/was the annual revenue?",
+                type: "radio",
+                name: "q7",
+                options: [
+                    { text: "Not applicable", score: null, max: null, na: true },
+                    { text: "Pre-revenue", score: 3, max: 10 },
+                    { text: "Under £1m", score: 5, max: 10 },
+                    { text: "£1m – £10m", score: 8, max: 10 },
+
+                    { text: "£10m+", score: 10, max: 10 }
+                ]
+            },
+            {
+                question: "8. How hungry are you to build a serious business now?",
+                type: "radio",
+                name: "q8",
+                options: [
+                    { text: "I already have a serious business", score: 10, max: 10 },
+                    { text: "Plan to launch within the next 6 months", score: 6, max: 10 },
+                    { text: "Plan to launch within the next 12 months", score: 4, max: 10 },
+                    { text: "Ready to launch now", score: 8, max: 10 }
+                ]
+            },
+            {
+                question: "9. Would you think in terms of scale beyond your local market?",
+                type: "radio",
+                name: "q9",
+                options: [
+                    { text: "No", score: 2, max: 8 },
+                    { text: "Primarily local", score: 4, max: 8 },
+                    { text: "Regional", score: 6, max: 8 },
+                    { text: "Global from inception", score: 8, max: 8 }
+                ]
+            },
+            {
+                question: "10. Capital you could realistically deploy in the next 12 months?",
+                type: "radio",
+                name: "q10",
+                options: [
+                    { text: "Below £10k", score: 2, max: 10 },
+                    { text: "£10k–£100k", score: 4, max: 10 },
+                    { text: "£100k–£1m", score: 7, max: 10 },
+                    { text: "£1m+", score: 10, max: 10 }
+                ]
+            },
+            {
+                question: "11. Are you determined to become wealthy for yourself, your family and your loved ones?",
+                type: "radio",
+                name: "q11",
+                options: [
+                    { text: "I have all the knowledge, network and accountability to make this happen", score: 10, max: 10 },
+                    { text: "I would appreciate extra knowledge", score: 8, max: 10 },
+                    { text: "I need knowledge and network", score: 6, max: 10 },
+                    { text: "I need knowledge, network and accountability", score: 4, max: 10 }
+                ]
+            },
+            {
+                question: "12. How ambitious are you?",
+                type: "radio",
+                name: "q12",
+                options: [
+                    { text: "I want stability and comfort", score: 2, max: 10 },
+                    { text: "I am driven to create outsized impact", score: 7, max: 10 },
+                    { text: "I aim for financial independence", score: 4, max: 10 },
+                    { text: "I want to lead in my category", score: 10, max: 10 }
+                ]
+            },
+            {
+                question: "13. What best describes your motivation for building extraordinary wealth?",
+                type: "radio",
+                name: "q13",
+                options: [
+                    { text: "Building something meaningful and lasting", score: 8, max: 10 },
+                    { text: "Recognition and status", score: 3, max: 10 },
+                    { text: "Using wealth as a tool to solve larger problems", score: 10, max: 10 },
+                    { text: "Personal freedom and independence", score: 5, max: 10 }
+                ]
+            },
+            {
+                question: "14. Are you prepared to work 6 days per week – with a minimum of 60 hours?",
+                type: "radio",
+                name: "q14",
+                options: [
+                    { text: "Only for short burst", score: 5, max: 10 },
+                    { text: "Absolutely, for as long as required", score: 10, max: 10 },
+                    { text: "No, would prefer 40 hours", score: 2, max: 10 }
+                ]
+            },
+            {
+                question: "15. How do you typically perform during sustained periods of pressure and uncertainty?",
+                type: "radio",
+                name: "q15",
+                options: [
+                    { text: "I manage for short periods", score: 5, max: 10 },
+                    { text: "I become sharper and more decisive", score: 10, max: 10 },
+                    { text: "My performance declines", score: 2, max: 10 },
+                    { text: "I remain effective and focused", score: 8, max: 10 }
+                ]
+            },
+            {
+                question: "16. When things don’t go to plan or you experience a setback, what is your typical reaction?",
+                type: "radio",
+                name: "q16",
+                options: [
+                    { text: "I regroup after some time", score: 5, max: 10 },
+                    { text: "Setbacks increase my determination", score: 10, max: 10 },
+                    { text: "I find it discouraging", score: 2, max: 10 },
+                    { text: "I analyse and adjust quickly", score: 8, max: 10 }
+                ]
+            },
+            {
+                question: "17. How important is personal development to your long-term success?",
+                type: "radio",
+                name: "q17",
+                options: [
+                    { text: "I consistently invest in growth", score: 10, max: 10 },
+                    { text: "Not particularly important", score: 2, max: 10 },
+                    { text: "Somewhat useful", score: 5, max: 10 }
+                ]
+            },
+            {
+                question: "18. How would people who work with you describe your energy?",
+                type: "radio",
+                name: "q18",
+                options: [
+                    { text: "Intensely solution-driven and contagious", score: 10, max: 10 },
+                    { text: "Positive and practical", score: 6, max: 10 },
+                    { text: "Often sceptical or critical", score: 3, max: 10 }
+                ]
+            },
+            {
+                question: "19. How quickly do you learn and apply new concepts?",
+                type: "radio",
+                name: "q19",
+                options: [
+                    { text: "Exceptionally fast and adaptable", score: 10, max: 10 },
+                    { text: "At an average pace", score: 5, max: 10 },
+                    { text: "Slowly", score: 2, max: 10 },
+                    { text: "Quickly", score: 8, max: 10 }
+                ]
+            },
+            {
+                question: "20. Similar to chess, how strong is your ability to recognise patterns, think strategically, and build successful solutions?",
+                type: "radio",
+                name: "q20",
+                options: [
+                    { text: "I consistently think in multi-layer strategic horizons", score: 10, max: 10 },
+                    { text: "I react to immediate moves", score: 2, max: 10 },
+                    { text: "I design systems with long-term positioning", score: 8, max: 10 },
+                    { text: "I plan several steps ahead", score: 6, max: 10 }
+                ]
+            },
+            {
+                question: "21. How would you describe your ability to identify market gaps and develop businesses with defensible advantages?",
+                type: "radio",
+                name: "q21",
+                options: [
+                    { text: "I spot opportunities early", score: 6, max: 10 },
+                    { text: "I instinctively think in terms of moats and leverage", score: 10, max: 10 },
+                    { text: "I refine existing ideas", score: 3, max: 10 },
+                    { text: "I design differentiation from the outset", score: 8, max: 10 }
+                ]
+            },
+            {
+                question: "22. What is your risk tolerance?",
+                type: "radio",
+                name: "q22",
+                options: [
+                    { text: "I take calculated risks when necessary", score: 6, max: 10 },
+                    { text: "I pursue asymmetric, high-upside opportunities", score: 10, max: 10 },
+                    { text: "I prefer security and minimal downside", score: 2, max: 10 },
+                    { text: "I am comfortable with strategic risk", score: 8, max: 10 }
+                ]
+            },
+            {
+                question: "23. Risk Preference: Which matters more to you right now?",
+                type: "radio",
+                name: "q23",
+                options: [
+                    { text: "A balance of stability and growth", score: 5, max: 10 },
+                    { text: "Speed and asymmetric upside", score: 10, max: 10 },
+                    { text: "Predictability and steady income", score: 2, max: 10 },
+                    { text: "Growth with controlled downside", score: 7, max: 10 }
+                ]
+            },
+            {
+                question: "24. Time Horizon: When do you expect meaningful results?",
+                type: "radio",
+                name: "q24",
+                options: [
+                    { text: "3–7 years", score: 6, max: 10 },
+                    { text: "10+ years", score: 10, max: 10 },
+                    { text: "1–3 years", score: 3, max: 10 },
+                    { text: "7–10 years", score: 8, max: 10 }
+                ]
+            },
+            {
+                question: "25. Do you have a global mindset?",
+                type: "radio",
+                name: "q25",
+                options: [
+                    { text: "I design businesses to scale globally from inception", score: 10, max: 10 },
+                    { text: "I focus mainly on my local market", score: 2, max: 10 },
+                    { text: "I think internationally from early stages", score: 8, max: 10 },
+                    { text: "I consider regional expansion", score: 5, max: 10 }
+                ]
+            },
+            {
+                question: "26. Strengths: Where are your strongest?",
+                type: "radio",
+                name: "q26",
+                options: [
+                    { text: "Tech/Product", score: 8, max: 10 },
+                    { text: "Sales/Marketing", score: 7, max: 10 },
+                    { text: "Operations/Finance", score: 6, max: 10 },
+                    { text: "Investing/Deal-maker", score: 10, max: 10 }
+                ]
+            },
+            {
+                question: "27. Which best describes your relationship with numbers?",
+                type: "radio",
+                name: "q27",
+                options: [
+                    { text: "I actively model scenarios to guide decisions", score: 10, max: 10 },
+                    { text: "I rely on others for financial insight", score: 2, max: 10 },
+                    { text: "I can interpret P&L, balance sheets and cash flow", score: 8, max: 10 },
+                    { text: "I understand basic reports", score: 5, max: 10 }
+                ]
+            },
+            {
+                question: "28. How effective are you at finding and leveraging funding sources?",
+                type: "radio",
+                name: "q28",
+                options: [
+                    { text: "Some exposure", score: 5, max: 10 },
+                    { text: "Proven track record raising capital", score: 10, max: 10 },
+                    { text: "Limited experience", score: 2, max: 10 },
+                    { text: "Strong network and capability", score: 8, max: 10 }
+                ]
+            },
+            {
+                question: "29. How effectively can you plan and execute modern marketing tactics such as influencer campaigns, retargeting, and AI-driven optimisation?",
+                type: "radio",
+                name: "q29",
+                options: [
+                    { text: "Advanced, data-driven optimisation", score: 10, max: 10 },
+                    { text: "Moderate practical experience", score: 6, max: 10 },
+                    { text: "Basic familiarity", score: 3, max: 10 },
+                    { text: "Strong multi-channel execution", score: 8, max: 10 }
+                ]
+            },
+            {
+                question: "30. Before establishing a business, how much thought do you give to optimal tax-efficient and structural setup from the outset?",
+                type: "radio",
+                name: "q30",
+                options: [
+                    { text: "I architect long-term compounding from day one", score: 10, max: 10 },
+                    { text: "I address it later", score: 2, max: 10 },
+                    { text: "I plan structure before launch", score: 8, max: 10 },
+                    { text: "I’m aware but not proactive", score: 5, max: 10 }
+                ]
+            },
+            {
+                question: "31. Which change would most likely increase your company’s valuation?",
+                type: "radio",
+                name: "q31",
+                options: [
+                    { text: "Expanding rapidly into new regions", score: 7, max: 10 },
+                    { text: "Converting customers to recurring revenue", score: 10, max: 10 },
+                    { text: "Increasing short-term sales", score: 3, max: 10 },
+                    { text: "Closing larger one-off deals", score: 5, max: 10 }
+                ]
+            },
+            {
+                question: "32. Current Position: Tick which best describes you today?",
+                type: "radio",
+                name: "q32",
+                options: [
+                    { text: "Running an early stage business", score: 6, max: 10 },
+                    { text: "Leading a scaling enterprise", score: 10, max: 10 },
+                    { text: "Starting from zero", score: 2, max: 10 },
+                    { text: "Running a profitable business", score: 8, max: 10 }
+                ]
+            },
+            {
+                question: "33. Which best describes the people you spend the most time with?",
+                type: "radio",
+                name: "q33",
+                options: [
+                    { text: "Ambitious and growth-oriented peers", score: 8, max: 10 },
+                    { text: "Mostly non-business peers", score: 2, max: 10 },
+                    { text: "High-calibre operators and investors", score: 10, max: 10 },
+                    { text: "Mixed social and business circle", score: 5, max: 10 }
+                ]
+            },
+            {
+                question: "34. When you experience failure, how do you typically respond?",
+                type: "radio",
+                name: "q34",
+                options: [
+                    { text: "I learn and try again", score: 7, max: 10 },
+                    { text: "It significantly discourages me", score: 2, max: 10 },
+                    { text: "It fuels my determination", score: 10, max: 10 },
+                    { text: "I recover slowly", score: 4, max: 10 }
+                ]
+            },
+            {
+                question: "35. How comfortable are you learning financial fundamentals such as profit, cash flow, and balance sheets?",
+                type: "radio",
+                name: "q35",
+                options: [
+                    { text: "I apply them confidently in decisions", score: 10, max: 10 },
+                    { text: "I avoid numbers when possible", score: 2, max: 10 },
+                    { text: "I actively study and improve", score: 8, max: 10 },
+                    { text: "I understand the basics", score: 5, max: 10 }
+                ]
+            },
+            {
+                question: "36. How strong is your willingness to commit serious time and effort to building something meaningful?",
+                type: "radio",
+                name: "q36",
+                options: [
+                    { text: "I will do whatever is required", score: 10, max: 10 },
+                    { text: "I prefer balance first", score: 2, max: 10 },
+                    { text: "I am willing to work 6 days consistently", score: 8, max: 10 },
+                    { text: "I can commit during important phases", score: 5, max: 10 }
+                ]
+            },
+            {
+                question: "37. What best describes your current exposure to business building?",
+                type: "radio",
+                name: "q37",
+                options: [
+                    { text: "Small revenue-generating activity", score: 7, max: 10 },
+                    { text: "None yet", score: 2, max: 10 },
+                    { text: "I have already launched something serious", score: 10, max: 10 },
+                    { text: "Side projects only", score: 4, max: 10 }
+                ]
+            }
+        ];
+
+        function unlockSite() {
+            const input = document.getElementById("sitePassword");
+            const error = document.getElementById("passwordError");
+
+            if (input.value === SITE_PASSWORD) {
+                document.getElementById("passwordScreen").classList.add("hidden");
+                document.getElementById("appContainer").classList.remove("hidden");
+                error.classList.add("hidden");
+            } else {
+                error.classList.remove("hidden");
+            }
+        }
+
+        document.getElementById("sitePassword").addEventListener("keydown", function(e) {
+            if (e.key === "Enter") unlockSite();
+        });
+
+        function goToAssessment() {
+            const form = document.getElementById("introForm");
+            if (!form.checkValidity()) {
+                form.reportValidity();
+                return;
+            }
+
+            userData = {
+                name: document.getElementById("fullName").value,
+                age: document.getElementById("age").value,
+                city: document.getElementById("city").value,
+                postCode: document.getElementById("postCode").value,
+                curr: document.getElementById("currOcc").value,
+                prop: document.getElementById("propOcc").value,
+                incYear1: document.getElementById("incYear1").value,
+                incYear2: document.getElementById("incYear2").value,
+                incYear3: document.getElementById("incYear3").value
+            };
+
+            document.getElementById("introPage").classList.add("hidden");
+            document.getElementById("assessmentPage").classList.remove("hidden");
+            document.getElementById("assessmentCandidateLabel").innerHTML = `Candidate: <strong>${escapeHtml(userData.name)}</strong>`;
+
+            renderAssessment();
+            window.scrollTo(0, 0);
+        }
+
+        function renderAssessment() {
+            const container = document.getElementById("assessmentQuestions");
+            let html = "";
+
+            assessmentData.forEach((q, index) => {
+                html += `<div class="question-block">`;
+                html += `<span class="question-text">${escapeHtml(q.question)}</span>`;
+
+                q.options.forEach((opt, optIndex) => {
+                    const radioId = `${q.name}_${optIndex}`;
+                    html += `
+                        <label class="option-label">
+                            <input type="radio" name="${q.name}" id="${radioId}" value="${opt.score === null ? "NA" : opt.score}"
+                                data-max="${opt.max === null ? "" : opt.max}"
+                                data-na="${opt.na ? "true" : "false"}"
+                                onchange="${opt.hasSuboptions ? "toggleGeneralBusinessSuboptions(true)" : (q.type === "radio-with-suboptions" ? "toggleGeneralBusinessSuboptions(false)" : "")}">
+                            ${escapeHtml(opt.text)}
+                        </label>
+                    `;
+                });
+
+                if (q.type === "radio-with-suboptions") {
+                    html += `
+                        <div id="generalBusinessSubWrap" class="sub-choice-wrap hidden">
+                            <div class="sub-choice-title">Please select all that apply:</div>
+                            <div class="sub-choice-grid">
+                    `;
+                    generalBusinessSubOptions.forEach((item, i) => {
+                        html += `
+                            <label>
+                                <input type="checkbox" name="generalBusinessSub" value="${escapeHtml(item)}">
+                                ${escapeHtml(item)}
+                            </label>
+                        `;
+                    });
+                    html += `
+                            </div>
+                        </div>
+                    `;
+                }
+
+                html += `</div>`;
+            });
+
+            container.innerHTML = html;
+        }
+
+        function toggleGeneralBusinessSuboptions(show) {
+            const wrap = document.getElementById("generalBusinessSubWrap");
+            if (!wrap) return;
+            wrap.classList.toggle("hidden", !show);
+        }
+
+        function calculateScores() {
+            let earned = 0;
+            let possible = 0;
+
+            for (const q of assessmentData) {
+                const selected = document.querySelector(`input[name="${q.name}"]:checked`);
+                if (!selected) {
+                    return { valid: false };
+                }
+
+                const isNA = selected.dataset.na === "true";
+                const scoreVal = selected.value;
+                const maxVal = selected.dataset.max;
+
+                if (!isNA && scoreVal !== "NA" && maxVal !== "") {
+                    earned += parseInt(scoreVal, 10);
+                    possible += parseInt(maxVal, 10);
+                }
+            }
+
+            return { valid: true, earned, possible };
+        }
+
+        function generateFinalReport() {
+            const result = calculateScores();
+            if (!result.valid) {
+                alert("Please answer all questions.");
+                return;
+            }
+
+            currentEarned = result.earned;
+            currentMax = result.possible;
+
+            const perc = currentMax > 0 ? Math.round((currentEarned / currentMax) * 100) : 0;
+
+            document.getElementById("assessmentPage").classList.add("hidden");
+            document.getElementById("reportPage").classList.remove("hidden");
+            document.getElementById("reportCandidateLabel").innerHTML = `Candidate: <strong>${escapeHtml(userData.name)}</strong>`;
+
+            const pillars = [
+                { name: "WHY", score: Math.min(100, perc + 2), desc: "Mindset, goals and purpose around wealth and long-term value creation." },
+                { name: "STRATEGY", score: Math.min(100, perc + 4), desc: "Ability to identify market gaps, recognize patterns, and build moats." },
+                { name: "GRIT", score: Math.max(0, perc - 3), desc: "Performance under pressure and resilience during uncertainty." },
+                { name: "ASSETS & ACCUMULATION", score: perc, desc: "Financial literacy, modeling, and capital allocation efficiency." },
+                { name: "LEVERAGE & TIME", score: Math.min(100, perc + 1), desc: "Marketing tactics and long-term time horizon planning." },
+                { name: "HABITS & ENVIRONMENT", score: Math.max(0, perc - 1), desc: "The quality of your network and commitment to personal growth." }
+            ];
+
+            const comps = ["Elon Musk", "Warren Buffett", "Jeff Bezos", "Ray Dalio", "Sara Blakely", "James Clear"];
+            const quotes = [
+                "Something is possible; then probability will occur.",
+                "Price is what you pay. Value is what you get.",
+                "Your margin is my opportunity.",
+                "Pain + Reflection = Progress.",
+                "Don't be intimidated by what you don't know.",
+                "You fall to the level of your systems."
+            ];
+
+            const generalSelections = Array.from(document.querySelectorAll('input[name="generalBusinessSub"]:checked')).map(el => el.value);
+
+            let personalInfoHtml = `
+                <div class="report-box">
+                    <h3 style="margin-top:0; color:#f47c20;">Candidate Details</h3>
+                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px 18px;">
+                        <div><strong>Name:</strong> ${escapeHtml(userData.name)}</div>
+                        <div><strong>Age:</strong> ${escapeHtml(userData.age)}</div>
+                        <div><strong>City:</strong> ${escapeHtml(userData.city)}</div>
+                        <div><strong>Post Code:</strong> ${escapeHtml(userData.postCode)}</div>
+                        <div><strong>Current Occupation:</strong> ${escapeHtml(userData.curr)}</div>
+                        <div><strong>Proposed Occupation:</strong> ${escapeHtml(userData.prop)}</div>
+                        <div><strong>Last 3 Years Personal Income (£):</strong> ${escapeHtml(userData.incYear1)}, ${escapeHtml(userData.incYear2)}, ${escapeHtml(userData.incYear3)}</div>
+                        <div><strong>Date:</strong> ${new Date().toLocaleDateString()}</div>
+                    </div>
+                </div>
+            `;
+
+            let scoreHtml = `
+                <div class="report-box" style="text-align:center;">
+                    <div style="font-size:1.2em; color:#666; font-weight:700;">Overall Score</div>
+                    <div style="font-size:4.6em; font-weight:800; color:#f47c20; line-height:1;">${currentEarned}<span style="font-size:0.35em; color:#666;">/${currentMax}</span></div>
+                    <div style="font-size:1.1em; margin-top:8px;">Overall Match: <strong>${perc}%</strong></div>
+                </div>
+            `;
+
+            let pillarHtml = `<div class="report-box"><h3 style="margin-top:0; color:#f47c20;">Success Pillars</h3>`;
+            pillars.forEach(p => {
+                pillarHtml += `
+                    <div style="display:flex; gap:18px; align-items:flex-start; margin-bottom:18px;">
+                        <div style="font-size:2.3em; font-weight:800; color:#f47c20; min-width:90px;">${p.score}%</div>
+                        <div style="border-left:4px solid #bbb; padding-left:14px;">
+                            <div style="font-weight:800;">${p.name}</div>
+                            <div>${p.desc}</div>
+                        </div>
+                    </div>
+                `;
+            });
+            pillarHtml += `</div>`;
+
+            let deepDiveHtml = `<div class="report-box"><h3 style="margin-top:0; color:#f47c20;">Deep Dive</h3>`;
+            pillars.forEach((p, i) => {
+                deepDiveHtml += `
+                    <div style="margin-bottom:26px;">
+                        <h4 style="margin-bottom:8px;">${p.name} Analysis</h4>
+                        <p style="font-style:italic; color:#666; border-left:4px solid #f47c20; padding-left:12px;">"${quotes[i]}"</p>
+                        <p>Your score suggests alignment with ${comps[i]}. Reaching elite levels requires a shift from doing to orchestrating capital. Focus on asymmetric upside.</p>
+                    </div>
+                `;
+            });
+            deepDiveHtml += `</div>`;
+
+            let extraInfo = "";
+            if (generalSelections.length > 0) {
+                extraInfo = `
+                    <div class="report-box">
+                        <h3 style="margin-top:0; color:#f47c20;">General Businesses Selected</h3>
+                        <div>${generalSelections.map(escapeHtml).join(", ")}</div>
+                    </div>
+                `;
+            }
+
+            document.getElementById("reportContent").innerHTML = personalInfoHtml + scoreHtml + pillarHtml + deepDiveHtml + extraInfo;
+            window.scrollTo(0, 0);
+        }
+
+        function restartAssessment() {
+            location.reload();
+        }
+
+        function escapeHtml(str) {
+            if (str === null || str === undefined) return "";
+            return String(str)
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#039;");
+        }
+    </script>
+</body>
+</html>
